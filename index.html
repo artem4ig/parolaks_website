@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Приклад сайту з паралаксом</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Шапка сайту -->
+  <header class="site-header">
+    <div class="container flex" style="justify-content:space-between;align-items:center;padding:0.8rem 0;">
+      <div class="logo">MySite</div>
+      <nav class="site-nav" aria-label="Головна навігація">
+        <a href="#">Головна</a>
+        <a href="#">Про нас</a>
+        <a href="#">Контакти</a>
+        <a class="btn btn--primary" href="#">Увійти</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero із паралаксом -->
+  <section class="parallax-bg">
+    <div>
+      <h1>Ласкаво просимо</h1>
+      <p>Ефект паралаксу робить сайт стильним</p>
+      <div style="margin-top:1rem;">
+        <a class="btn btn--primary" href="#">Почати</a>
+        <a class="btn btn--ghost" href="#">Дізнатися більше</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контент: картки -->
+  <main>
+    <section class="container" style="padding-top:2rem;">
+      <h2 class="text-center">Наші послуги</h2>
+      <div class="grid row-cols-auto" style="margin-top:1.5rem;">
+        <article class="card">
+          <h3>Заголовок</h3>
+          <p>Короткий опис картки. <span class="text-muted">Додаткова інформація</span></p>
+        </article>
+        <article class="card">
+          <h3>Ще одна картка</h3>
+          <p>Опис другого елементу сайту.</p>
+        </article>
+        <article class="card">
+          <h3>Третя картка</h3>
+          <p>І т.д.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Футер -->
+  <footer style="margin-top:2rem;padding:2rem 0;background:var(--color-surface);">
+    <div class="container text-center text-muted">© 2025 MySite</div>
+  </footer>
+</body>
+</html>
